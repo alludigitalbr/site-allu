@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { partnerModels, services, whatsappLink } from "@/lib/site-data";
 
@@ -76,9 +77,20 @@ export default function Services() {
             className="group sm:col-span-2 lg:col-span-3 rounded-2xl gradient-brand p-7 lg:p-8 text-white hover:-translate-y-0.5 hover:shadow-lg hover:shadow-brand-600/25 transition-all grid lg:grid-cols-2 gap-8"
           >
             <div className="flex flex-col">
-              <span className="inline-flex items-center rounded-full bg-white/15 px-2.5 py-1 text-xs font-semibold w-fit">
-                Nura
-              </span>
+              <div className="flex flex-wrap items-center gap-3">
+                <span className="inline-flex items-center rounded-full bg-white/15 px-2.5 py-1 text-xs font-semibold w-fit">
+                  Nura
+                </span>
+                <span className="inline-flex items-center rounded-full bg-white px-3 py-1.5">
+                  <Image
+                    src="/images/brand/whatsapp/inline-green.svg"
+                    alt="WhatsApp"
+                    width={1487}
+                    height={346}
+                    className="h-5 w-auto"
+                  />
+                </span>
+              </div>
               <h3 className="mt-3 text-xl font-semibold">
                 Plataforma de Atendimento do WhatsApp com IA
               </h3>

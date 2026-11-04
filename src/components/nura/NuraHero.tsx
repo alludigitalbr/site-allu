@@ -55,6 +55,17 @@ export default function NuraHero() {
                 Ver planos
               </a>
             </div>
+
+            <div className="mt-8 flex items-center gap-3 text-sm font-medium text-ink-500 dark:text-ink-400">
+              <span>Funciona com</span>
+              <Image
+                src="/images/brand/whatsapp/inline-green.svg"
+                alt="WhatsApp"
+                width={1487}
+                height={346}
+                className="h-6 w-auto"
+              />
+            </div>
           </div>
 
           {/* Real product screenshot */}

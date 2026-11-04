@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import Image from "next/image";
 
 type Msg = { from: "client" | "ai"; text: string };
 
@@ -130,7 +131,13 @@ export default function NuraLiveSimulator() {
               <span className="h-2.5 w-2.5 rounded-full bg-ink-200 dark:bg-ink-700" />
               <span className="h-2.5 w-2.5 rounded-full bg-ink-200 dark:bg-ink-700" />
               <span className="ml-3 flex items-center gap-1.5 text-xs font-medium text-ink-500 dark:text-ink-400">
-                <span className="h-2 w-2 rounded-full bg-emerald-500" />
+                <Image
+                  src="/images/brand/whatsapp/glyph-green.svg"
+                  alt=""
+                  width={720}
+                  height={720}
+                  className="h-4 w-4"
+                />
                 WhatsApp — Ana Paula
               </span>
             </div>

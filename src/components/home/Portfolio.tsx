@@ -28,6 +28,14 @@ export default function Portfolio() {
           </h2>
         </div>
 
+        <Image
+          src="/images/brand/meta-tech-provider.png"
+          alt="Meta Tech Provider, parceiro certificado"
+          width={640}
+          height={407}
+          className="mt-8 h-28 w-auto rounded-xl"
+        />
+
         {/* Cases */}
         <div className="mt-10 grid gap-5">
           {portfolioCases.map((c) => {

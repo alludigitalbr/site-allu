@@ -97,6 +97,13 @@ export default function Services() {
               <p className="mt-3 text-sm text-white/85">
                 WhatsApp, Instagram e Messenger centralizados a partir de R$350/mês
               </p>
+              <Image
+                src="/images/brand/meta-tech-provider.png"
+                alt="Meta Tech Provider, parceiro certificado"
+                width={640}
+                height={407}
+                className="mt-6 h-20 w-auto rounded-lg self-start"
+              />
               <span className="mt-6 inline-flex items-center gap-1.5 text-sm font-semibold">
                 Conhecer o Nura
                 <svg

@@ -56,15 +56,24 @@ export default function NuraHero() {
               </a>
             </div>
 
-            <div className="mt-8 flex items-center gap-3 text-sm font-medium text-ink-500 dark:text-ink-400">
-              <span>Funciona com</span>
+            <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-4">
               <Image
-                src="/images/brand/whatsapp/inline-green.svg"
-                alt="WhatsApp"
-                width={1487}
-                height={346}
-                className="h-6 w-auto"
+                src="/images/brand/meta-tech-provider.png"
+                alt="Meta Tech Provider, parceiro certificado"
+                width={640}
+                height={407}
+                className="h-20 w-auto rounded-lg"
               />
+              <div className="flex items-center gap-3 text-sm font-medium text-ink-500 dark:text-ink-400">
+                <span>Funciona com</span>
+                <Image
+                  src="/images/brand/whatsapp/inline-green.svg"
+                  alt="WhatsApp"
+                  width={1487}
+                  height={346}
+                  className="h-6 w-auto"
+                />
+              </div>
             </div>
           </div>
 

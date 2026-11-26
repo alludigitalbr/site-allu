@@ -107,8 +107,9 @@ export default function Home() {
                   Indústria de instrumentos musicais
                 </h3>
                 <p className="mt-3 text-sm text-ink-500 dark:text-ink-400">
-                  O próprio time criou um ERP de pós-venda para o SAC. A Allu está entrando para
-                  cuidar da parte técnica, e eles seguem donos do produto.
+                  O time organizava tudo em planilhas do Excel. Com a base real dessas planilhas,
+                  criou do zero o próprio ERP no Claude Code. A Allu está na consultoria da parte
+                  técnica, e eles seguem como donos do produto.
                 </p>
               </div>
             </div>

@@ -132,7 +132,7 @@ export default function Home() {
             <div className="mt-12 text-center">
               <h2 className={titulo}>Vamos olhar seu app?</h2>
               <p className="mt-3 text-ink-500 dark:text-ink-400">
-                A primeira conversa é gratuita e tem 45 minutos. WhatsApp (11) 91437-3505.
+                A primeira conversa é gratuita e tem 15 minutos. WhatsApp (11) 91437-3505.
               </p>
               <Cta className="mt-7 justify-center" />
             </div>

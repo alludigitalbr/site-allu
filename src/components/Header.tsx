@@ -11,11 +11,8 @@ const NURA_APP_URL = "https://crm.chatallu.com.br/";
 
 export default function Header() {
   const pathname = usePathname();
-  const isHome = pathname === "/";
   const isNuraSection = pathname.startsWith("/nura");
   const [open, setOpen] = useState(false);
-
-  const hrefFor = (href: string) => (isHome ? href : `/${href}`);
 
   return (
     <header className="fixed top-0 left-0 w-full z-50 glass-panel border-b">
@@ -34,13 +31,13 @@ export default function Header() {
 
           <nav className="hidden lg:flex items-center gap-7">
             {navLinks.map((link) => (
-              <a
+              <Link
                 key={link.href}
-                href={hrefFor(link.href)}
+                href={link.href}
                 className="text-sm font-medium text-ink-700 dark:text-ink-200 hover:text-brand-500 transition-colors"
               >
                 {link.label}
-              </a>
+              </Link>
             ))}
             <Link
               href="/nura"
@@ -75,7 +72,7 @@ export default function Header() {
               rel="noopener noreferrer"
               className="inline-flex items-center rounded-lg gradient-brand px-5 py-2.5 text-sm font-semibold text-white shadow-sm shadow-brand-600/30 hover:-translate-y-0.5 transition-transform"
             >
-              Falar com o time
+              Fale aqui
             </a>
           </div>
 
@@ -104,14 +101,14 @@ export default function Header() {
         {open && (
           <nav className="lg:hidden flex flex-col gap-1 pb-4">
             {navLinks.map((link) => (
-              <a
+              <Link
                 key={link.href}
-                href={hrefFor(link.href)}
+                href={link.href}
                 onClick={() => setOpen(false)}
                 className="py-2 text-sm font-medium text-ink-700 dark:text-ink-200 hover:text-brand-500"
               >
                 {link.label}
-              </a>
+              </Link>
             ))}
             <Link
               href="/nura"
@@ -137,7 +134,7 @@ export default function Header() {
               rel="noopener noreferrer"
               className="mt-2 inline-flex items-center justify-center rounded-lg gradient-brand px-5 py-2.5 text-sm font-semibold text-white"
             >
-              Falar com o time
+              Fale aqui
             </a>
           </nav>
         )}

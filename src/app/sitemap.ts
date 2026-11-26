@@ -7,6 +7,10 @@ const baseUrl = "https://www.alludigital.com.br";
 export default function sitemap(): MetadataRoute.Sitemap {
   const routes = [
     { path: "", priority: 1, changeFrequency: "weekly" as const },
+    { path: "/sobre", priority: 0.6, changeFrequency: "monthly" as const },
+    { path: "/servicos", priority: 0.7, changeFrequency: "monthly" as const },
+    { path: "/portfolio", priority: 0.7, changeFrequency: "monthly" as const },
+    { path: "/contato", priority: 0.5, changeFrequency: "monthly" as const },
     { path: "/nura", priority: 0.9, changeFrequency: "weekly" as const },
     { path: "/servicos/consultoria-ti-ia", priority: 0.8, changeFrequency: "monthly" as const },
     { path: "/servicos/consultoria-desenvolvimento", priority: 0.8, changeFrequency: "monthly" as const },

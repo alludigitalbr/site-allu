@@ -15,12 +15,15 @@ export function whatsappLink(message: string) {
 }
 
 export const navLinks = [
-  { label: "Início", href: "#inicio" },
-  { label: "Sobre Nós", href: "#sobre" },
-  { label: "Serviços", href: "#servicos" },
-  { label: "Portfólio", href: "#portfolio" },
-  { label: "Contato", href: "#contato" },
+  { label: "Início", href: "/" },
+  { label: "Sobre Nós", href: "/sobre" },
+  { label: "Serviços", href: "/servicos" },
+  { label: "Portfólio", href: "/portfolio" },
+  { label: "Contato", href: "/contato" },
 ];
+
+// Link do "Agendamento de horários" do Google Agenda. Vazio = botão de agendar não aparece.
+export const bookingUrl: string = "https://calendar.app.google/73Za5XW7MaRrstns9";
 
 export const partnerModels = [
   {

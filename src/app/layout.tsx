@@ -10,18 +10,19 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://alludigital.com.br"),
-  title: "Allu Digital - Inovação em Agentes de IA para o seu Negócio",
+  title: "Seu app funciona. E com clientes reais? — Allu Digital",
   description:
-    "Especialistas em desenvolvimento de Agentes de IA e soluções no-code/low-code para empresas B2B. Transforme seu negócio com inteligência artificial.",
+    "Consultoria de IA com governança técnica para PMEs que criam apps com Claude Code ou ChatGPT: segurança, LGPD, backup, servidor e banco de dados, do protótipo à produção.",
   keywords: [
+    "consultoria de IA para PMEs",
+    "app criado com IA em produção",
+    "governança de desenvolvimento com IA",
+    "Claude Code",
+    "ChatGPT",
+    "LGPD",
+    "backup e segurança de aplicativos",
     "agentes de IA",
-    "inteligência artificial",
     "automação",
-    "B2B",
-    "no-code",
-    "low-code",
-    "consultoria IA",
-    "portfólio de projetos de IA",
   ],
   icons: {
     icon: [
@@ -32,9 +33,9 @@ export const metadata: Metadata = {
     apple: "/apple-icon.png",
   },
   openGraph: {
-    title: "Allu Digital - Inovação em Agentes de IA para o seu Negócio",
+    title: "Seu app funciona. E com clientes reais? — Allu Digital",
     description:
-      "Especialistas em desenvolvimento de Agentes de IA e soluções no-code/low-code para empresas B2B.",
+      "Consultoria de IA com governança técnica para PMEs que criam apps com Claude Code ou ChatGPT: segurança, LGPD, backup, servidor e banco de dados, do protótipo à produção.",
     url: "https://alludigital.com.br",
     locale: "pt_BR",
     type: "website",

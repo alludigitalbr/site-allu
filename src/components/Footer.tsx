@@ -12,7 +12,7 @@ export default function Footer() {
           <h3 className="text-white font-semibold mb-4">Serviços</h3>
           <ul className="space-y-2 text-sm">
             <li>
-              <a href="/#parcerias" className="hover:text-white transition-colors">
+              <a href="/servicos#parcerias" className="hover:text-white transition-colors">
                 Parcerias
               </a>
             </li>
@@ -43,17 +43,17 @@ export default function Footer() {
           <h3 className="text-white font-semibold mb-4">Empresa</h3>
           <ul className="space-y-2 text-sm">
             <li>
-              <a href="/#sobre" className="hover:text-white transition-colors">
+              <a href="/sobre" className="hover:text-white transition-colors">
                 Sobre Nós
               </a>
             </li>
             <li>
-              <a href="/#portfolio" className="hover:text-white transition-colors">
+              <a href="/portfolio" className="hover:text-white transition-colors">
                 Portfólio
               </a>
             </li>
             <li>
-              <a href="/#contato" className="hover:text-white transition-colors">
+              <a href="/contato" className="hover:text-white transition-colors">
                 Contato
               </a>
             </li>

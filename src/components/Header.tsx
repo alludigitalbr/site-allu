@@ -50,7 +50,7 @@ export default function Header() {
                 height={20}
                 className="h-5 w-5"
               />
-              Nura
+              IA WhatsApp
             </Link>
           </nav>
 
@@ -115,7 +115,7 @@ export default function Header() {
               onClick={() => setOpen(false)}
               className="py-2 text-sm font-semibold gradient-brand-text"
             >
-              Nura
+              IA WhatsApp
             </Link>
             {isNuraSection && (
               <a

@@ -44,5 +44,25 @@
       "destination": "/servicos/infraestrutura-manutencao-rede",
       "permanent": true
     }
+  ],
+  "headers": [
+    {
+      "source": "/lp-agosto-nura/:path*",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/lp-agosto-nura",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    }
   ]
 }

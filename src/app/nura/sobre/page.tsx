@@ -1,15 +1,16 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import NuraSubNav from "@/components/nura/NuraSubNav";
 import { whatsappLink } from "@/lib/site-data";
 import { sobreCompany } from "@/lib/nura-pages-data";
 
-export const metadata: Metadata = {
-  title: "Sobre o Nura CRM",
-  description:
-    "O Nura é um produto desenvolvido no Brasil pela Allu Digital, criado para organizar o atendimento e as vendas que acontecem pelo WhatsApp.",
-};
+export const metadata: Metadata = pageMeta({
+    title: "Sobre o Nura CRM",
+    description: "O Nura é um produto desenvolvido no Brasil pela Allu Digital, criado para organizar o atendimento e as vendas que acontecem pelo WhatsApp.",
+    path: "/nura/sobre",
+});
 
 export default function NuraSobrePage() {
   return (

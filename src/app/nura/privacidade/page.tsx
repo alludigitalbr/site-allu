@@ -1,14 +1,16 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import LegalContent from "@/components/legal/LegalContent";
 import { legalMeta, privacyBlocks } from "@/lib/legal-data";
 
-export const metadata: Metadata = {
-  title: "Política de Privacidade — Nura",
-  description: "Política de Privacidade da plataforma Nura, operada pela Allu Digital.",
-};
+export const metadata: Metadata = pageMeta({
+    title: "Política de Privacidade — Nura",
+    description: "Política de Privacidade da plataforma Nura, operada pela Allu Digital.",
+    path: "/nura/privacidade",
+});
 
 export default function PrivacidadePage() {
   return (

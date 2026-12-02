@@ -9,7 +9,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://alludigital.com.br"),
+  metadataBase: new URL("https://www.alludigital.com.br"),
   title: "Seu app funciona. E com clientes reais? — Allu Digital",
   description:
     "Consultoria de IA com governança técnica para PMEs que criam apps com Claude Code ou ChatGPT: segurança, LGPD, backup, servidor e banco de dados, do protótipo à produção.",

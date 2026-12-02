@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Header from "@/components/Header";
+import JsonLd from "@/components/JsonLd";
 import Footer from "@/components/Footer";
 import { whatsappLink } from "@/lib/site-data";
 import {
@@ -12,12 +14,11 @@ import {
   devSteps,
 } from "@/lib/consultoria-dev-data";
 
-export const metadata: Metadata = {
-  title: "Consultoria em Desenvolvimento — Allu Digital",
-  description:
-    "Seu sistema foi criado com IA e precisa de organização? Estruturamos o código, versionamento com GitHub, CI/CD, deploy em VPS e gestão ágil com Jira. Pacote de 10h por R$1.500.",
-  alternates: { canonical: "/servicos/consultoria-desenvolvimento" },
-};
+export const metadata: Metadata = pageMeta({
+    title: "Consultoria em Desenvolvimento — Allu Digital",
+    description: "Seu sistema foi criado com IA e precisa de organização? Estruturamos o código, versionamento com GitHub, CI/CD, deploy em VPS e gestão ágil com Jira. Pacote de 10h por R$1.500.",
+    path: "/servicos/consultoria-desenvolvimento",
+});
 
 function Check() {
   return (
@@ -34,6 +35,7 @@ function Check() {
 export default function ConsultoriaDesenvolvimentoPage() {
   return (
     <>
+      <JsonLd data={{"@context":"https://schema.org","@type":"Service","name":"Consultoria em Desenvolvimento","url":"https://www.alludigital.com.br/servicos/consultoria-desenvolvimento","description":"Organização de código, versionamento com GitHub, CI/CD, deploy em VPS e gestão ágil para sistemas criados com IA.","provider":{"@id":"https://www.alludigital.com.br/#organization"},"areaServed":"BR","offers":{"@type":"Offer","price":"1500","priceCurrency":"BRL","description":"Pacote de 10 horas de consultoria"}}} />
       <Header />
       <main className="flex-1">
         <section className="relative pt-32 pb-20 lg:pt-40 lg:pb-24 overflow-hidden">

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -6,11 +7,11 @@ import NuraSubNav from "@/components/nura/NuraSubNav";
 import { whatsappLink } from "@/lib/site-data";
 import { afiliadosMotivos } from "@/lib/nura-pages-data";
 
-export const metadata: Metadata = {
-  title: "Programa de Afiliados — Nura CRM",
-  description:
-    "Indique o Nura CRM e fique com 100% da mensalidade do primeiro mês por cada venda indicada.",
-};
+export const metadata: Metadata = pageMeta({
+    title: "Programa de Afiliados — Nura CRM",
+    description: "Indique o Nura CRM e fique com 100% da mensalidade do primeiro mês por cada venda indicada.",
+    path: "/nura/afiliados",
+});
 
 export default function NuraAfiliadosPage() {
   return (

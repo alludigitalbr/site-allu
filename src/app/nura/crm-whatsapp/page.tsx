@@ -1,15 +1,16 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import NuraSubNav from "@/components/nura/NuraSubNav";
 import { whatsappLink } from "@/lib/site-data";
 import { whatsappOferece } from "@/lib/nura-pages-data";
 
-export const metadata: Metadata = {
-  title: "CRM para WhatsApp — Nura",
-  description:
-    "Nura CRM transforma o WhatsApp em uma operação organizada de atendimento, vendas e automação — para equipes que vendem e atendem pelo WhatsApp.",
-};
+export const metadata: Metadata = pageMeta({
+    title: "CRM para WhatsApp — Nura",
+    description: "Nura CRM transforma o WhatsApp em uma operação organizada de atendimento, vendas e automação — para equipes que vendem e atendem pelo WhatsApp.",
+    path: "/nura/crm-whatsapp",
+});
 
 export default function NuraCrmWhatsappPage() {
   return (

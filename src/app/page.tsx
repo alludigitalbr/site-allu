@@ -1,12 +1,16 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Header from "@/components/Header";
+import JsonLd from "@/components/JsonLd";
 import Footer from "@/components/Footer";
 import Cta from "@/components/home/Cta";
 import Diagnostico from "@/components/home/Diagnostico";
 
-export const metadata: Metadata = {
-  alternates: { canonical: "/" },
-};
+export const metadata: Metadata = pageMeta({
+    title: "Consultoria de IA para apps criados com Claude Code e ChatGPT — Allu Digital",
+    description: "Seu app funciona no seu computador. E com clientes reais? Segurança, LGPD, backup e servidor para apps criados com Claude Code ou ChatGPT.",
+    path: "/",
+});
 
 const entregas = [
   {
@@ -39,6 +43,7 @@ const cartao = "rounded-2xl bg-white dark:bg-ink-900 border border-ink-200 dark:
 export default function Home() {
   return (
     <>
+      <JsonLd data={{"@context":"https://schema.org","@type":"ProfessionalService","@id":"https://www.alludigital.com.br/#organization","name":"Allu Digital","url":"https://www.alludigital.com.br","logo":"https://www.alludigital.com.br/images/brand/allu-logo.png","image":"https://www.alludigital.com.br/og.png","description":"Consultoria de IA com governança técnica para PMEs que criam apps com Claude Code ou ChatGPT: segurança, LGPD, backup, servidor e banco de dados.","telephone":"+55 11 91437-3505","email":"contato@alludigital.com.br","areaServed":"BR","sameAs":["https://www.linkedin.com/company/allu-digitalbr","https://www.instagram.com/allu_digital/"]}} />
       <Header />
       <main className="flex-1">
         <section className="relative pt-36 pb-20 lg:pt-48 lg:pb-28 overflow-hidden">

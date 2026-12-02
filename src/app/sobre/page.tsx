@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import About from "@/components/home/About";
 
-export const metadata: Metadata = {
-  title: "Sobre Nós — Allu Digital",
-  description: "Consultoria de Inteligência Artificial e automação de processos: quem somos, o que fazemos e como trabalhamos.",
-  alternates: { canonical: "/sobre" },
-};
+export const metadata: Metadata = pageMeta({
+    title: "Sobre Nós — Allu Digital",
+    description: "Consultoria de Inteligência Artificial e automação de processos: quem somos, o que fazemos e como trabalhamos.",
+    path: "/sobre",
+});
 
 export default function SobrePage() {
   return (

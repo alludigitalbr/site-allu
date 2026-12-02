@@ -1,14 +1,16 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import LegalContent from "@/components/legal/LegalContent";
 import { legalMeta, termsBlocks } from "@/lib/legal-data";
 
-export const metadata: Metadata = {
-  title: "Termos de Uso — Nura",
-  description: "Termos de Uso da plataforma Nura, operada pela Allu Digital.",
-};
+export const metadata: Metadata = pageMeta({
+    title: "Termos de Uso — Nura",
+    description: "Termos de Uso da plataforma Nura, operada pela Allu Digital.",
+    path: "/nura/termos",
+});
 
 export default function TermosPage() {
   return (

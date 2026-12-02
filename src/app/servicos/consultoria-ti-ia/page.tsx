@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Header from "@/components/Header";
+import JsonLd from "@/components/JsonLd";
 import Footer from "@/components/Footer";
 import { whatsappLink } from "@/lib/site-data";
 import {
@@ -10,11 +12,11 @@ import {
   consultoriaSteps,
 } from "@/lib/consultoria-data";
 
-export const metadata: Metadata = {
-  title: "Consultoria de IA — Allu Digital",
-  description:
-    "Diagnóstico de TI, automação de processos, soluções com Inteligência Artificial e integração de sistemas. Pacote de 10h de consultoria por R$1.500.",
-};
+export const metadata: Metadata = pageMeta({
+    title: "Consultoria de IA — Allu Digital",
+    description: "Diagnóstico de TI, automação de processos, soluções com Inteligência Artificial e integração de sistemas. Pacote de 10h de consultoria por R$1.500.",
+    path: "/servicos/consultoria-ti-ia",
+});
 
 function Check() {
   return (
@@ -31,6 +33,7 @@ function Check() {
 export default function ConsultoriaPage() {
   return (
     <>
+      <JsonLd data={{"@context":"https://schema.org","@type":"Service","name":"Consultoria de IA","url":"https://www.alludigital.com.br/servicos/consultoria-ti-ia","description":"Diagnóstico de TI, automação de processos, soluções com Inteligência Artificial e integração de sistemas.","provider":{"@id":"https://www.alludigital.com.br/#organization"},"areaServed":"BR","offers":{"@type":"Offer","price":"1500","priceCurrency":"BRL","description":"Pacote de 10 horas de consultoria"}}} />
       <Header />
       <main className="flex-1">
         <section className="relative pt-32 pb-20 lg:pt-40 lg:pb-24 overflow-hidden">

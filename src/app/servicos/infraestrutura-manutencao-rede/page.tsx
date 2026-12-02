@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { whatsappLink } from "@/lib/site-data";
@@ -12,12 +13,11 @@ import {
   suporteSteps,
 } from "@/lib/infra-suporte-data";
 
-export const metadata: Metadata = {
-  title: "Infraestrutura e Manutenção da Rede de Computadores — Allu Digital",
-  description:
-    "Cabeamento estruturado, redes wi-fi, servidores, VPN, backup, suporte técnico remoto e presencial e manutenção preventiva e corretiva. Avulso ou contrato mensal.",
-  alternates: { canonical: "/servicos/infraestrutura-manutencao-rede" },
-};
+export const metadata: Metadata = pageMeta({
+    title: "Infraestrutura e Manutenção da Rede de Computadores — Allu Digital",
+    description: "Cabeamento estruturado, redes wi-fi, servidores, VPN, backup, suporte técnico remoto e presencial e manutenção preventiva e corretiva. Avulso ou contrato mensal.",
+    path: "/servicos/infraestrutura-manutencao-rede",
+});
 
 const infraGroup = infraFeatures.filter((f) => f.title !== "Instalação e gestão de servidores");
 

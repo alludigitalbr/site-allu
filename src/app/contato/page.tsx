@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Contact from "@/components/home/Contact";
 
-export const metadata: Metadata = {
-  title: "Contato — Allu Digital",
-  description: "Fale com a Allu Digital por WhatsApp ou e-mail.",
-  alternates: { canonical: "/contato" },
-};
+export const metadata: Metadata = pageMeta({
+    title: "Contato — Allu Digital",
+    description: "Fale com a Allu Digital por WhatsApp ou e-mail.",
+    path: "/contato",
+});
 
 export default function ContatoPage() {
   return (

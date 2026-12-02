@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import NuraSubNav from "@/components/nura/NuraSubNav";
@@ -6,11 +7,11 @@ import NuraFaq from "@/components/nura/NuraFaq";
 import { whatsappLink } from "@/lib/site-data";
 import { iaFeatures, iaModels, iaSecurity, iaFaq } from "@/lib/nura-pages-data";
 
-export const metadata: Metadata = {
-  title: "IA do Nura CRM — Resumo, transcrição e apoio ao atendimento",
-  description:
-    "Conheça a IA do Nura CRM: resumo inteligente de conversas, transcrição de áudio, triagem de leads e Agente Supervisor de Atendimento IA.",
-};
+export const metadata: Metadata = pageMeta({
+    title: "IA do Nura CRM — Resumo, transcrição e apoio ao atendimento",
+    description: "Conheça a IA do Nura CRM: resumo inteligente de conversas, transcrição de áudio, triagem de leads e Agente Supervisor de Atendimento IA.",
+    path: "/nura/ia",
+});
 
 export default function NuraIaPage() {
   return (

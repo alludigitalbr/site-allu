@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -7,11 +8,11 @@ import NuraFaq from "@/components/nura/NuraFaq";
 import { whatsappLink } from "@/lib/site-data";
 import { recursosCategorias, recursosFaq } from "@/lib/nura-pages-data";
 
-export const metadata: Metadata = {
-  title: "Recursos do Nura CRM — Todas as funcionalidades",
-  description:
-    "Inbox unificada, canais, CRM e vendas, automações, agendamento, campanhas, IA, relatórios e gestão — todos os recursos do Nura CRM em um só lugar.",
-};
+export const metadata: Metadata = pageMeta({
+    title: "Recursos do Nura CRM — Todas as funcionalidades",
+    description: "Inbox unificada, canais, CRM e vendas, automações, agendamento, campanhas, IA, relatórios e gestão — todos os recursos do Nura CRM em um só lugar.",
+    path: "/nura/recursos",
+});
 
 export default function NuraRecursosPage() {
   return (

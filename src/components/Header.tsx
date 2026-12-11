@@ -29,19 +29,19 @@ export default function Header() {
             />
           </Link>
 
-          <nav className="hidden lg:flex items-center gap-7">
+          <nav className="hidden lg:flex items-center gap-4 xl:gap-7">
             {navLinks.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
-                className="text-sm font-medium text-ink-700 dark:text-ink-200 hover:text-brand-500 transition-colors"
+                className="whitespace-nowrap text-sm font-medium text-ink-700 dark:text-ink-200 hover:text-brand-500 transition-colors"
               >
                 {link.label}
               </Link>
             ))}
             <Link
               href="/nura"
-              className="flex items-center gap-1.5 text-sm font-semibold gradient-brand-text hover:opacity-80 transition-opacity"
+              className="flex items-center gap-1.5 whitespace-nowrap text-sm font-semibold gradient-brand-text hover:opacity-80 transition-opacity"
             >
               <Image
                 src="/images/brand/nura/nura-icon.svg"
@@ -50,7 +50,7 @@ export default function Header() {
                 height={20}
                 className="h-5 w-5"
               />
-              IA WhatsApp
+              WhatsApp
             </Link>
           </nav>
 
@@ -70,7 +70,7 @@ export default function Header() {
               href={whatsappLink("Olá! Gostaria de falar com o time da Allu Digital.")}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center rounded-lg gradient-brand px-5 py-2.5 text-sm font-semibold text-white shadow-sm shadow-brand-600/30 hover:-translate-y-0.5 transition-transform"
+              className="inline-flex items-center whitespace-nowrap rounded-lg gradient-brand px-5 py-2.5 text-sm font-semibold text-white shadow-sm shadow-brand-600/30 hover:-translate-y-0.5 transition-transform"
             >
               Fale aqui
             </a>
@@ -115,7 +115,7 @@ export default function Header() {
               onClick={() => setOpen(false)}
               className="py-2 text-sm font-semibold gradient-brand-text"
             >
-              IA WhatsApp
+              WhatsApp
             </Link>
             {isNuraSection && (
               <a

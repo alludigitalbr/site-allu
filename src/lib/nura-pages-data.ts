@@ -3,6 +3,7 @@ export const nuraSubNav = [
   { href: "/nura/crm-whatsapp", label: "CRM para WhatsApp" },
   { href: "/nura/recursos", label: "Recursos" },
   { href: "/nura/ia", label: "IA" },
+  { href: "/nura/clinicas-de-estetica", label: "Clínicas de estética" },
   { href: "/nura/afiliados", label: "Afiliados" },
   { href: "/nura/sobre", label: "Sobre" },
 ];

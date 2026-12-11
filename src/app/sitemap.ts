@@ -18,6 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/nura/crm-whatsapp", priority: 0.8 },
     { path: "/nura/recursos", priority: 0.8 },
     { path: "/nura/ia", priority: 0.7 },
+    { path: "/nura/clinicas-de-estetica", priority: 0.8 },
     { path: "/nura/afiliados", priority: 0.6 },
     { path: "/nura/sobre", priority: 0.5 },
     { path: "/nura/privacidade", priority: 0.3 },

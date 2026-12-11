@@ -10,6 +10,9 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.alludigital.com.br"),
+  verification: {
+    other: { "business-profile-verification": "jMXjf2lzfkrz-_GW7JL0hBHw_V-ER-KelCgB5ekTAg8" },
+  },
   title: "Seu app funciona. E com clientes reais? — Allu Digital",
   description:
     "Consultoria de IA com governança técnica para PMEs que criam apps com Claude Code ou ChatGPT: segurança, LGPD, backup, servidor e banco de dados, do protótipo à produção.",

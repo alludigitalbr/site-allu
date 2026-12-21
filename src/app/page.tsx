@@ -59,7 +59,7 @@ const ofertas = [
     preco: "Sob consulta",
     detalhe: "mensal",
     texto:
-      "Monitoramento, backup testado e correção quando algo quebra. É a diferença entre “publiquei” e “está operando”.",
+      "Monitoramento, backup testado e correção quando algo quebra.",
     pacote: "",
     mensagem: "Olá! Quero saber como funciona a Sustentação mensal do meu app.",
     destaque: false,
@@ -77,7 +77,7 @@ const faq = [
   },
   {
     p: "E se eu já publiquei?",
-    r: "Melhor ainda. O Diagnóstico mostra o que está exposto hoje e o que corrigir primeiro, sem parar a sua operação.",
+    r: "Sem problema. O Diagnóstico mostra o que está exposto hoje e o que corrigir primeiro, sem parar a sua operação.",
   },
   {
     p: "Quanto custa o servidor por mês?",
@@ -159,11 +159,11 @@ export default function Home() {
                 Meu app foi feito com IA
               </p>
               <h2 className="mt-3 text-2xl sm:text-3xl font-bold text-ink-900 dark:text-white">
-                Funciona na demonstração. E depois?
+                Seu app está pronto para clientes?
               </h2>
               <p className="mt-4 text-ink-500 dark:text-ink-400">
-                Ele funciona na demonstração, mas você não sabe se está seguro, quanto vai custar por
-                mês, nem quem resolve se cair às 22h. A gente revisa, publica e sustenta.
+                Ele funciona na demonstração, mas você não sabe se está seguro nem quanto vai custar
+                por mês. A gente revisa, publica e sustenta.
               </p>
               <a href="#oferta" className={`${botaoPrimario} mt-6 py-3`}>
                 Ver como funciona
@@ -179,7 +179,7 @@ export default function Home() {
               <p className="mt-3 text-ink-500 dark:text-ink-400">
                 Conversa sem resposta, histórico no celular do vendedor, ninguém sabe quem fez
                 follow-up. O Nura organiza o atendimento da equipe no WhatsApp, Instagram e
-                Messenger, com IA supervisionada registrando a conversa.
+                Messenger, e a IA registra cada conversa.
               </p>
               <p className="mt-4 font-semibold text-ink-900 dark:text-white">A partir de R$ 350/mês</p>
               <Link href="/nura" className={`${botaoSecundario} mt-5 py-3`}>

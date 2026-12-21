@@ -34,8 +34,8 @@ export default function Diagnostico() {
           Antes de colocar cliente de verdade no seu app, confira
         </h2>
         <p className="mt-3 text-ink-500 dark:text-ink-400">
-          Cinco perguntas, menos de 1 minuto. Se alguma resposta foi &quot;não sei&quot;, é exatamente
-          aí que a Allu entra.
+          Cinco perguntas, menos de 1 minuto. Se alguma resposta foi &quot;não sei&quot;, a gente
+          pode te ajudar.
         </p>
 
         <div className="mt-8 space-y-4">

@@ -134,7 +134,7 @@ export default function Home() {
             </h1>
             <p className="mt-6 text-lg sm:text-xl text-ink-500 dark:text-ink-400 max-w-2xl mx-auto">
               Você construiu com ChatGPT, Claude Code, Replit ou Adapta Skip. A Allu coloca em
-              produção com servidor, backup, segurança e LGPD, e fica na sustentação depois que publica.
+              produção com servidor, backup, segurança e LGPD e, se preferir, pode ficar na sustentação depois que publica.
             </p>
             <div className="mt-9 flex flex-wrap gap-4 justify-center">
               <a href="#app-com-ia" className={botaoPrimario}>

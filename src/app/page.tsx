@@ -11,8 +11,8 @@ import { contact, whatsappLink } from "@/lib/site-data";
 import LeadLink from "@/components/home/LeadLink";
 
 export const metadata: Metadata = pageMeta({
-    title: "Consultoria de IA para apps criados com Claude Code e ChatGPT — Allu Digital",
-    description: "Seu app funciona no seu computador. E com clientes reais? Segurança, LGPD, backup e servidor para apps criados com Claude Code, ChatGPT, Replit ou Adapta Skip.",
+    title: "Consultoria de IA para sistemas e aplicativos criados com Claude Code e ChatGPT — Allu Digital",
+    description: "Seu sistema funciona no seu computador. E com clientes reais? Segurança, LGPD, backup e servidor para sistemas e aplicativos criados com Claude Code, ChatGPT, Replit ou Adapta Skip.",
     path: "/",
 });
 
@@ -61,7 +61,7 @@ const ofertas = [
     texto:
       "Monitoramento, backup testado e correção quando algo quebra.",
     pacote: "",
-    mensagem: "Olá! Quero saber como funciona a Sustentação mensal do meu app.",
+    mensagem: "Olá! Quero saber como funciona a Sustentação mensal do meu sistema.",
     destaque: false,
   },
 ];
@@ -81,10 +81,10 @@ const faq = [
   },
   {
     p: "Quanto custa o servidor por mês?",
-    r: "Depende do uso, e essa é uma das respostas do Diagnóstico: uma estimativa antes de você comprometer orçamento.",
+    r: "Depende do uso, e no Diagnóstico você sai com uma estimativa do custo mensal.",
   },
   {
-    p: "Vocês atendem quem vende pelo WhatsApp e não tem app?",
+    p: "Vocês atendem quem vende pelo WhatsApp e não tem sistema próprio?",
     r: "Sim. É o Nura, a partir de R$ 350/mês, com implantação acompanhada.",
   },
 ];
@@ -107,7 +107,7 @@ function Estrelas() {
 export default function Home() {
   return (
     <>
-      <JsonLd data={{"@context":"https://schema.org","@type":"ProfessionalService","@id":"https://www.alludigital.com.br/#organization","name":"Allu Digital","url":"https://www.alludigital.com.br","logo":"https://www.alludigital.com.br/images/brand/allu-logo.png","image":"https://www.alludigital.com.br/og.png","description":"Consultoria de IA com governança técnica para PMEs que criam apps com Claude Code ou ChatGPT: segurança, LGPD, backup, servidor e banco de dados.","telephone":"+55 11 91437-3505","email":"contato@alludigital.com.br","areaServed":"BR","sameAs":["https://www.linkedin.com/company/allu-digitalbr","https://www.instagram.com/allu_digital/"]}} />
+      <JsonLd data={{"@context":"https://schema.org","@type":"ProfessionalService","@id":"https://www.alludigital.com.br/#organization","name":"Allu Digital","url":"https://www.alludigital.com.br","logo":"https://www.alludigital.com.br/images/brand/allu-logo.png","image":"https://www.alludigital.com.br/og.png","description":"Consultoria de IA com governança técnica para PMEs que criam sistemas e aplicativos com Claude Code ou ChatGPT: segurança, LGPD, backup, servidor e banco de dados.","telephone":"+55 11 91437-3505","email":"contato@alludigital.com.br","areaServed":"BR","sameAs":["https://www.linkedin.com/company/allu-digitalbr","https://www.instagram.com/allu_digital/"]}} />
       <JsonLd
         data={{
           "@context": "https://schema.org",
@@ -129,7 +129,7 @@ export default function Home() {
               Você construiu com IA. Agora precisa operar sem risco.
             </p>
             <h1 className="mt-4 text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-ink-900 dark:text-white">
-              Seu app funciona no seu computador.{" "}
+              Seu sistema funciona no seu computador.{" "}
               <span className="gradient-brand-text">E com clientes reais?</span>
             </h1>
             <p className="mt-6 text-lg sm:text-xl text-ink-500 dark:text-ink-400 max-w-2xl mx-auto">
@@ -138,7 +138,7 @@ export default function Home() {
             </p>
             <div className="mt-9 flex flex-wrap gap-4 justify-center">
               <a href="#app-com-ia" className={botaoPrimario}>
-                Meu app foi feito com IA
+                Criei um sistema com IA
               </a>
               <a href="#whatsapp" className={botaoSecundario}>
                 Perco cliente no WhatsApp
@@ -156,14 +156,15 @@ export default function Home() {
           <div className="mx-auto max-w-6xl px-5 grid lg:grid-cols-5 gap-6">
             <div id="app-com-ia" className={`${cartao} lg:col-span-3 p-8 scroll-mt-28`}>
               <p className="text-sm font-semibold uppercase tracking-wide text-brand-600">
-                Meu app foi feito com IA
+                Criei um sistema com IA
               </p>
               <h2 className="mt-3 text-2xl sm:text-3xl font-bold text-ink-900 dark:text-white">
-                Seu app está pronto para clientes?
+                Seu sistema está pronto para clientes?
               </h2>
               <p className="mt-4 text-ink-500 dark:text-ink-400">
-                Ele funciona na demonstração, mas você não sabe se está seguro nem quanto vai custar
-                por mês. A gente revisa, publica e sustenta.
+                Ele funciona nos testes, mas você ainda não sabe se está seguro, quanto vai custar por
+                mês e quem resolve se ele cair. A gente revisa, coloca no ar e, se você quiser,
+                acompanha depois.
               </p>
               <a href="#oferta" className={`${botaoPrimario} mt-6 py-3`}>
                 Ver como funciona
@@ -407,7 +408,7 @@ export default function Home() {
               ))}
             </div>
             <div className="mt-12 text-center">
-              <h2 className={titulo}>Vamos olhar seu app?</h2>
+              <h2 className={titulo}>Vamos olhar seu sistema?</h2>
               <p className="mt-3 text-ink-500 dark:text-ink-400">
                 A primeira conversa é gratuita e tem 15 minutos.
               </p>

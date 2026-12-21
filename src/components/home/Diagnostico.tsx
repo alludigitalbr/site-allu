@@ -31,7 +31,7 @@ export default function Diagnostico() {
     <section id="antes-de-publicar" className="py-20 lg:py-24 bg-ink-50 dark:bg-ink-950 scroll-mt-20">
       <div className="mx-auto max-w-3xl px-5">
         <h2 className="text-3xl sm:text-4xl font-bold text-ink-900 dark:text-white">
-          Antes de colocar cliente de verdade no seu app, confira
+          Antes de colocar cliente de verdade no seu sistema ou aplicativo, confira
         </h2>
         <p className="mt-3 text-ink-500 dark:text-ink-400">
           Cinco perguntas, menos de 1 minuto. Se alguma resposta foi &quot;não sei&quot;, a gente

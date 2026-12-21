@@ -8,7 +8,7 @@ export default function Cta({ className = "" }: { className?: string }) {
   return (
     <div className={`flex flex-wrap gap-4 ${className}`}>
       <a
-        href={whatsappLink("Olá! Criei um app com IA e quero colocá-lo em produção com segurança.")}
+        href={whatsappLink("Olá! Criei um sistema com IA e quero colocá-lo em produção com segurança.")}
         target="_blank"
         rel="noopener noreferrer"
         onClick={trackLead}

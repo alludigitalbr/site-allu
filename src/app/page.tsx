@@ -146,7 +146,7 @@ export default function Home() {
             </div>
             <p className="mt-6 text-sm text-ink-500 dark:text-ink-400">
               <Estrelas /> <strong className="text-ink-900 dark:text-white">5,0 no Google</strong>, 6
-              avaliações · Preço público, sem reunião para descobrir quanto custa
+              avaliações
             </p>
           </div>
         </section>
@@ -240,7 +240,7 @@ export default function Home() {
         {/* 5. Escada de oferta */}
         <section id="oferta" className="py-20 lg:py-24 bg-ink-50 dark:bg-ink-950 scroll-mt-20">
           <div className="mx-auto max-w-6xl px-5">
-            <h2 className={titulo}>Preço público, do primeiro olhar à operação</h2>
+            <h2 className={titulo}>Serviços e valores</h2>
             <div className="mt-10 grid lg:grid-cols-3 gap-5">
               {ofertas.map((o) => (
                 <div

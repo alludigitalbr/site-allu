@@ -13,12 +13,12 @@ export const metadata: Metadata = {
   verification: {
     other: { "business-profile-verification": "jMXjf2lzfkrz-_GW7JL0hBHw_V-ER-KelCgB5ekTAg8" },
   },
-  title: "Seu app funciona. E com clientes reais? — Allu Digital",
+  title: "Seu sistema funciona. E com clientes reais? — Allu Digital",
   description:
-    "Consultoria de IA com governança técnica para PMEs que criam apps com Claude Code ou ChatGPT: segurança, LGPD, backup, servidor e banco de dados, do protótipo à produção.",
+    "Consultoria de IA com governança técnica para PMEs que criam sistemas e aplicativos com Claude Code ou ChatGPT: segurança, LGPD, backup, servidor e banco de dados, do protótipo à produção.",
   keywords: [
     "consultoria de IA para PMEs",
-    "app criado com IA em produção",
+    "sistema criado com IA em produção",
     "governança de desenvolvimento com IA",
     "Claude Code",
     "ChatGPT",
@@ -36,9 +36,9 @@ export const metadata: Metadata = {
     apple: "/apple-icon.png",
   },
   openGraph: {
-    title: "Seu app funciona. E com clientes reais? — Allu Digital",
+    title: "Seu sistema funciona. E com clientes reais? — Allu Digital",
     description:
-      "Consultoria de IA com governança técnica para PMEs que criam apps com Claude Code ou ChatGPT: segurança, LGPD, backup, servidor e banco de dados, do protótipo à produção.",
+      "Consultoria de IA com governança técnica para PMEs que criam sistemas e aplicativos com Claude Code ou ChatGPT: segurança, LGPD, backup, servidor e banco de dados, do protótipo à produção.",
     url: "https://alludigital.com.br",
     locale: "pt_BR",
     type: "website",

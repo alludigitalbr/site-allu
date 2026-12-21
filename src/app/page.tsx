@@ -166,7 +166,7 @@ export default function Home() {
               <p className="mt-4 text-ink-500 dark:text-ink-400">
                 Ele funciona nos testes, mas você ainda não sabe se está seguro, quanto vai custar por
                 mês e quem resolve se ele cair. A gente revisa, coloca no ar e, se você quiser,
-                acompanha depois.
+                fazemos a sustentação pra você.
               </p>
               <a href="#oferta" className={`${botaoPrimario} mt-6 py-3`}>
                 Ver como funciona

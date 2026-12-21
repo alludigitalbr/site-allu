@@ -240,7 +240,7 @@ export default function Home() {
         {/* 5. Escada de oferta */}
         <section id="oferta" className="py-20 lg:py-24 bg-ink-50 dark:bg-ink-950 scroll-mt-20">
           <div className="mx-auto max-w-6xl px-5">
-            <h2 className={titulo}>Serviços e valores</h2>
+            <h2 className={titulo}>Investimento</h2>
             <div className="mt-10 grid lg:grid-cols-3 gap-5">
               {ofertas.map((o) => (
                 <div

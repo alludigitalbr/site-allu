@@ -180,9 +180,10 @@ export default function Home() {
                 Perco cliente no WhatsApp
               </p>
               <p className="mt-3 text-ink-500 dark:text-ink-400">
-                Conversa sem resposta, histórico no celular do vendedor, ninguém sabe quem fez
+                Conversas sem resposta, histórico no celular do vendedor, ninguém sabe quem fez
                 follow-up. O Nura organiza o atendimento da equipe no WhatsApp, Instagram e
-                Messenger, e a IA registra cada conversa.
+                Messenger, com IA para resumir conversas, criar chatbots e disponibilizar a agenda
+                de consultas para leads.
               </p>
               <p className="mt-4 font-semibold text-ink-900 dark:text-white">A partir de R$ 350/mês</p>
               <Link href="/nura" className={`${botaoSecundario} mt-5 py-3`}>

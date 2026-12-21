@@ -5,32 +5,37 @@ import { whatsappLink } from "@/lib/site-data";
 import { trackLead } from "@/lib/track";
 
 const perguntas = [
-  "Os dados dos seus clientes estão protegidos?",
-  "Existe backup, e você já tentou restaurar?",
-  "Seu app está em dia com a LGPD?",
-  "Alguém cuida do servidor e do banco de dados?",
+  "Um cliente consegue ver os dados de outro?",
+  "Se o servidor cair hoje, você volta rápido? O backup já foi testado ou só está “configurado”?",
+  "As chaves de API estão protegidas, fora do código que a IA gerou?",
+  "Você sabe quanto vai custar por mês quando entrar gente de verdade?",
+  "Você tem a senha do servidor, e não só quem montou o protótipo?",
 ];
 
 const opcoes = ["Sim", "Não", "Não sei"];
 
+// Na pergunta 1, "Sim" é o risco; nas demais, o risco é "Não".
+const seguro = (i: number, r: string) => (i === 0 ? r === "Não" : r === "Sim");
+
 export default function Diagnostico() {
   const [respostas, setRespostas] = useState<Record<number, string>>({});
   const completo = Object.keys(respostas).length === perguntas.length;
-  const riscos = Object.values(respostas).filter((r) => r !== "Sim").length;
+  const riscos = Object.entries(respostas).filter(([i, r]) => !seguro(Number(i), r)).length;
 
   const mensagem = [
-    "Olá! Fiz o diagnóstico do meu app no site da Allu:",
+    "Olá! Fiz o checklist “Antes de publicar” no site da Allu:",
     ...perguntas.map((p, i) => `- ${p} ${respostas[i]}`),
   ].join("\n");
 
   return (
-    <section id="diagnostico" className="py-20 lg:py-24 bg-ink-50 dark:bg-ink-950 scroll-mt-20">
+    <section id="antes-de-publicar" className="py-20 lg:py-24 bg-ink-50 dark:bg-ink-950 scroll-mt-20">
       <div className="mx-auto max-w-3xl px-5">
         <h2 className="text-3xl sm:text-4xl font-bold text-ink-900 dark:text-white">
-          4 perguntas antes de abrir para clientes
+          Antes de colocar cliente de verdade no seu app, confira
         </h2>
         <p className="mt-3 text-ink-500 dark:text-ink-400">
-          Responda em menos de 1 minuto. &quot;Não sei&quot; também conta como ponto de atenção.
+          Cinco perguntas, menos de 1 minuto. Se alguma resposta foi &quot;não sei&quot;, é exatamente
+          aí que a Allu entra.
         </p>
 
         <div className="mt-8 space-y-4">
@@ -41,7 +46,7 @@ export default function Diagnostico() {
             >
               <legend className="sr-only">{pergunta}</legend>
               <p aria-hidden className="font-semibold text-ink-900 dark:text-white">
-                {pergunta}
+                {i + 1}. {pergunta}
               </p>
               <div className="mt-3 flex flex-wrap gap-2">
                 {opcoes.map((opcao) => (
@@ -71,6 +76,10 @@ export default function Diagnostico() {
                 {riscos === 0
                   ? "Boa base. Vale confirmar com um olhar técnico antes de crescer."
                   : `${riscos} ${riscos === 1 ? "ponto de atenção" : "pontos de atenção"} para resolver antes de colocar clientes reais.`}
+              </p>
+              <p className="mt-2 text-sm text-ink-500 dark:text-ink-400">
+                O Diagnóstico de 1 hora (R$ 200) revisa esses pontos no seu sistema e te entrega a
+                lista do que corrigir primeiro.
               </p>
               <a
                 href={whatsappLink(mensagem)}

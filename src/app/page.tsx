@@ -73,7 +73,7 @@ const faq = [
   },
   {
     p: "Preciso trocar de ferramenta?",
-    r: "Não necessariamente. Claude Code, ChatGPT, Replit, Adapta Skip, n8n, Dify: a gente parte do que você já construiu.",
+    r: "Não necessariamente. Claude Code, ChatGPT, Replit, Adapta Skip, n8n: a gente parte do que você já construiu.",
   },
   {
     p: "E se eu já publiquei?",
